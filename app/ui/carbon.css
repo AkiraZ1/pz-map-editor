@@ -1,0 +1,36 @@
+/* Design system: IBM Carbon v11, tema g100 (escuro). Fonte: carbondesignsystem.com
+   PADRAO DO PROJETO: toda cor, espaco, fonte e altura vem destes tokens. Nao usar hex solto no app.css. */
+:root {
+  /* camadas */
+  --cds-background: #161616; --cds-layer-01: #262626; --cds-layer-02: #393939; --cds-layer-03: #525252;
+  --cds-layer-hover-01: #333333; --cds-layer-hover-02: #474747; --cds-layer-selected-01: #393939;
+  --cds-field-01: #262626; --cds-field-02: #393939;
+  --cds-border-subtle-00: #393939; --cds-border-subtle-01: #525252; --cds-border-strong-01: #6f6f6f;
+  /* texto */
+  --cds-text-primary: #f4f4f4; --cds-text-secondary: #c6c6c6; --cds-text-placeholder: #6f6f6f;
+  --cds-text-helper: #a8a8a8; --cds-text-disabled: rgba(244,244,244,.25); --cds-text-on-color: #ffffff;
+  --cds-icon-secondary: #c6c6c6;
+  /* interacao */
+  --cds-interactive: #4589ff; --cds-button-primary: #0f62fe; --cds-button-primary-hover: #0050e6;
+  --cds-button-secondary: #6f6f6f; --cds-button-secondary-hover: #606060;
+  --cds-button-tertiary: #ffffff; --cds-focus: #ffffff; --cds-highlight: #002d9c;
+  --cds-link-primary: #78a9ff; --cds-overlay: rgba(0,0,0,.65);
+  /* estados */
+  --cds-support-error: #fa4d56; --cds-support-success: #42be65; --cds-support-warning: #f1c21b; --cds-support-info: #4589ff;
+  /* espaco (escala Carbon) */
+  --cds-spacing-01: 2px; --cds-spacing-02: 4px; --cds-spacing-03: 8px; --cds-spacing-04: 12px;
+  --cds-spacing-05: 16px; --cds-spacing-06: 24px; --cds-spacing-07: 32px; --cds-spacing-08: 40px; --cds-spacing-09: 48px;
+  /* alturas de controle: sm 32, md 40, lg 48 */
+  --cds-size-xs: 24px; --cds-size-sm: 32px; --cds-size-md: 40px; --cds-size-lg: 48px;
+  /* tipografia (IBM Plex se instalada) */
+  --cds-font-sans: "IBM Plex Sans", -apple-system, "Segoe UI", system-ui, sans-serif;
+  --cds-font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --cds-label-01: 400 12px/16px var(--cds-font-sans);   /* letter-spacing .32px */
+  --cds-body-compact-01: 400 14px/18px var(--cds-font-sans);
+  --cds-heading-compact-01: 600 14px/18px var(--cds-font-sans);
+  --cds-heading-02: 600 16px/22px var(--cds-font-sans);
+  --cds-heading-03: 400 20px/28px var(--cds-font-sans);
+  --cds-code-01: 400 12px/16px var(--cds-font-mono);
+  /* movimento */
+  --cds-duration-fast-01: 70ms; --cds-duration-fast-02: 110ms; --cds-easing: cubic-bezier(.2,0,.38,.9);
+}
